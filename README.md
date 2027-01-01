@@ -1,6 +1,6 @@
 # Emlak Oyunu
 
-Kartal'da bir emlakçının hikâyesi. Daire gezdir, pazarlık et, kendi evini al. Oyun henüz yapım aşamasında.
+İstanbul'da bir emlakçının hikâyesi. Daire gezdir, pazarlık et, kendi evini al. Oyun henüz yapım aşamasında.
 
 **[Son sürümü indir](https://github.com/emlak-ekibi/emlak-oyunu/releases/latest)**. Windows 10 ya da 11 gerekir.
 
